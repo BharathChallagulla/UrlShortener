@@ -36,7 +36,7 @@ The application follows a clean **Controller-Service-Repository** pattern to ens
 ```mermaid
 graph LR
     User((User)) -->|POST /shorten| Controller
-    User -->|GET /{code}| Controller
+    User -->|GET /:code| Controller
     Controller -->|Validate @Valid| DTO[Data Transfer Object]
     Controller -->|Process| Service
     Service -->|Base62 Encode/Decode| Logic
